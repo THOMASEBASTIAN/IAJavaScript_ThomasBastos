@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    background-color: black;
+}
+
+h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+#btnSearch {
+    position: absolute;
+    left: 610px;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 15px;
+    background-color: beige;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+#search {
+    position: relative;
+    left: 325px;
+    font-family: 'Poppins', sans-serif;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+}
+
+.results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+   position: relative;
+  left: 100px;
+  top: 20px;  
+  width: 180px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #13121223;
+  box-shadow: 0 2px 8px rgb(255, 254, 254);
+  text-align: center;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
