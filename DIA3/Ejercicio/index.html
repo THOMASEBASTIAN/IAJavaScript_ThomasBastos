@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TrendGear - Gestión de Clientes</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <h1>TrendGear Dataset Manager</h1>
+
+  <section class="form-container">
+    <h2>Agregar Nuevo Cliente</h2>
+
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="number" id="edad" placeholder="Edad">
+    <input type="text" id="producto" placeholder="Producto">
+    <input type="number" id="precio" placeholder="Precio">
+    <input type="text" id="metodo_pago" placeholder="Método de Pago">
+    <input type="date" id="fecha_compra">
+    <input type="text" id="ciudad" placeholder="Ciudad">
+    <input type="text" id="envio" placeholder="Tipo de Envío">
+
+    <button onclick="crearCliente()">Guardar Cliente</button>
+  </section>
+
+  <section class="list-container">
+    <h2>Clientes Registrados</h2>
+    <button onclick="cargarClientes()">Actualizar</button>
+    <div id="lista"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

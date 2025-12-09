@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #000000, #2a003f);
+  color: white;
+  padding: 30px;
+}
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #c77dff;
+}
+
+
+section {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  border: 1px solid #7209b7;
+}
+
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background: #0f001a;
+  color: white;
+}
+
+
+button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: #7209b7;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #560bad;
+  transform: scale(1.03);
+}
+
+
+.card {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border-left: 4px solid #9d4edd;
+}
+
+.delete-btn {
+  background: crimson;
+  margin-top: 10px;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
